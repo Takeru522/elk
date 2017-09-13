@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Copyright (c) 2017 Kiel University and others.
+  All rights reserved. This program and the accompanying materials
+  are made available under the terms of the Eclipse Public License v1.0
+  which accompanies this distribution, and is available at
+  http://www.eclipse.org/legal/epl-v10.html
+-->
+<feature
+      id="org.eclipse.elk.algorithms.feature"
+      label="Eclipse Layout Kernel (Incubation) - Layout Algorithms"
+      version="0.3.0.qualifier"
+      provider-name="Eclipse Layout Kernel"
+      plugin="org.eclipse.elk.core">
+
+   <description url="http://www.eclipse.org/elk">
+      The Eclipse Layout Kernel provides automatic layout to diagram
+editors and viewers. This feature adds basic support for using
+automatic layout in Graphiti-based editors.
+   </description>
+
+   <copyright>
+      Copyright (c) 2017 Kiel University and others.
+
+All rights reserved. This program and the accompanying materials
+are made available under the terms of the Eclipse Public License
+v1.0 which accompanies this distribution, and is available at
+http://www.eclipse.org/legal/epl-v10.html.
+   </copyright>
+
+   <license url="%licenseURL">
+      %license
+   </license>
+
+   <requires>
+      <import feature="org.eclipse.elk.feature" version="0.3.0.qualifier"/>
+   </requires>
+
+   <plugin
+         id="org.eclipse.elk.alg.common.compaction"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.elk.alg.disco"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.elk.alg.disco.debug"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.elk.alg.layered"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.elk.alg.mrtree"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+   <plugin
+         id="org.eclipse.elk.alg.force"
+         download-size="0"
+         install-size="0"
+         version="0.0.0"
+         unpack="false"/>
+
+</feature>
