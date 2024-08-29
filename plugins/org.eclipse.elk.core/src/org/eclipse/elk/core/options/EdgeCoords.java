@@ -1,5 +1,5 @@
 /*******************************************************************************
- * Copyright (c) 2010, 2015 Kiel University and others.
+ * Copyright (c) 2024 Kiel University and others.
  * 
  * This program and the accompanying materials are made available under the
  * terms of the Eclipse Public License 2.0 which is available at
@@ -10,7 +10,8 @@
 package org.eclipse.elk.core.options;
 
 /**
- * Definition of edge coordinate systems. To be accessed using {@link CoreOptions#JSON_EDGE_COORDS}.
+ * Edge coordinate systems for JSON output. To be accessed using {@link CoreOptions#JSON_EDGE_COORDS}.
+ * Applies to edges, and to labels of edges.
  */
 public enum EdgeCoords {
 
